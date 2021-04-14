@@ -1,6 +1,6 @@
 **Contents**
 
-[Home](https://github.com/dharnigk/MuscleSensor/wiki)
+[Muscle Sensor](https://github.com/dharnigk/MuscleSensor/wiki)
 
 **Getting started**
 
