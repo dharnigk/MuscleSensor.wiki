@@ -1,2 +1,1 @@
-
-# [Home](https://github.com/dharnigk/MuscleSensor/wiki)
+[Home](https://github.com/dharnigk/MuscleSensor/wiki)
