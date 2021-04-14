@@ -12,5 +12,5 @@ The position and orientation of the muscle sensor electrodes has a vast effect o
 ![](https://cdn-learn.adafruit.com/assets/assets/000/030/092/original/biometric_MyoWareMuscleSensor_EMG8.jpg?1453834931)
 
 ### 4. Understanding the code: 
-
+We know this sensor provides analog signal that can be read by the analog input of our microcontroller. We use the AnalogRead function to measure the values and print them in a loop. 
 
